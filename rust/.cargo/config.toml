@@ -1,0 +1,5 @@
+# minifb 0.28's macOS C backend declares a shared tentative Metal global.
+# Preserve common-symbol behavior with modern clang; the ARM64 cross-build
+# script supplies the same flag when Cargo runs outside this crate directory.
+[env]
+CFLAGS_aarch64_apple_darwin = { value = "-fcommon", force = false }

@@ -1,0 +1,7 @@
+# Cargo searches parent directories when invoked from rust/.
+# Keep all locked dependency sources in this handoff for offline builds.
+[source.crates-io]
+replace-with = "vendored-sources"
+
+[source.vendored-sources]
+directory = "vendor"

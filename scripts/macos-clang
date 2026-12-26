@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -eu
+root=$(cd -- "$(dirname -- "$0")/.." && pwd)
+args=()
+skip=0
+for arg in "$@"; do
+    if [ "$skip" = 1 ]; then skip=0; continue; fi
+    case "$arg" in
+        --target=*|-mmacosx-version-min=*) ;;
+        -target|--target) skip=1 ;;
+        *) args+=("$arg") ;;
+    esac
+done
+exec "$root/tools/zig-linux-x86_64-0.13.0/zig" cc -target aarch64-macos -isysroot "$root/tools/MacOSX14.5.sdk" -mmacosx-version-min=11.0 -idirafter "$root/tools/MacOSX14.5.sdk/usr/include" -L "$root/tools/MacOSX14.5.sdk/usr/lib" -F "$root/tools/MacOSX14.5.sdk/System/Library/Frameworks" "${args[@]}"

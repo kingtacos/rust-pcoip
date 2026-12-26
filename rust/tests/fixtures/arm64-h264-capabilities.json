@@ -1,0 +1,42 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "method": "Original ARM64 decoder capability constructors execute; JSON value operations are stubbed to record key/append calls, hardware availability set true.",
+  "fixtures": [
+    {
+      "kind": "hardware",
+      "capabilities": {
+        "BitDepth": [
+          "8BPP"
+        ],
+        "Subsampling": [
+          "4:2:0"
+        ],
+        "Scale": [
+          "Limited"
+        ],
+        "ColorSpace": [
+          "BT709"
+        ]
+      }
+    },
+    {
+      "kind": "software",
+      "capabilities": {
+        "ColorSpace": [
+          "BT709"
+        ],
+        "BitDepth": [
+          "8BPP"
+        ],
+        "Subsampling": [
+          "4:4:4",
+          "4:2:0"
+        ],
+        "Scale": [
+          "Full",
+          "Limited"
+        ]
+      }
+    }
+  ]
+}

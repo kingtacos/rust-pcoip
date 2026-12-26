@@ -1,0 +1,75 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "method": "Original ARM64 queue encoders; mutex functions stubbed successful; clock fixed at 0x12345678. Queue records only, not full transport packets.",
+  "fixtures": [
+    {
+      "kind": "keyboard",
+      "code": 0,
+      "flags": 0,
+      "hex": "000a000112345678000000000000000000000000"
+    },
+    {
+      "kind": "keyboard",
+      "code": 305419896,
+      "flags": 1,
+      "hex": "000a000112345678123456780000000001000000"
+    },
+    {
+      "kind": "keyboard",
+      "code": 128512,
+      "flags": 2,
+      "hex": "000a0001123456780001f6000000000002000000"
+    },
+    {
+      "kind": "keyboard",
+      "code": 4294967295,
+      "flags": 255,
+      "hex": "000a000112345678ffffffff00000000ff000000"
+    },
+    {
+      "kind": "mouse",
+      "words": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": [
+        0,
+        0
+      ],
+      "hex": "000a000212345678000000000000000000000000"
+    },
+    {
+      "kind": "mouse",
+      "words": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "bytes": [
+        6,
+        7
+      ],
+      "hex": "000a000212345678000100020003000400050607"
+    },
+    {
+      "kind": "mouse",
+      "words": [
+        65535,
+        32768,
+        4660,
+        43981,
+        65535
+      ],
+      "bytes": [
+        255,
+        255
+      ],
+      "hex": "000a000212345678ffff80001234abcdffffffff"
+    }
+  ]
+}

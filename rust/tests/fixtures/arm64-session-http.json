@@ -1,0 +1,46 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "method": "Original ARM64 HELLO/REJECT serializers execute; libc++ string operations, libc formatting, and wolfSSL SHA-256 callbacks emulated. SHA-256 callback wiring confirmed in MgmtSysImpl::initSystem at 0x142210.",
+  "fixtures": [
+    {
+      "kind": "hello",
+      "version": "1.0",
+      "hash_session_id": false,
+      "session_id": "0102030405060708",
+      "thumbprint": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "server_name": "server.example",
+      "connect_tag": "test-connect-tag",
+      "security": null,
+      "request": "POST /pcoip-client HTTP/1.1\r\nFrom: pcoip_client@teradici.com\r\nUser-Agent: PCoIPClient/1.0\r\nContent-Type: text/xml\r\nContent-Length:  285\r\n\r\n<PCOIP><HELLO version=\"1.0\" sessionID=\"0102030405060708\" spi=\"0\"><SESSION thumbprint=\"000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f\" serverName=\"server.example\" /><SIGNATURE>352c4e2f3f79110e90c289079a6545189f1ea09f220d5baf4500dae339ba8f68</SIGNATURE></HELLO></PCOIP>"
+    },
+    {
+      "kind": "hello",
+      "version": "1.0",
+      "hash_session_id": true,
+      "session_id": "0102030405060708",
+      "thumbprint": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "server_name": "server.example",
+      "connect_tag": "test-connect-tag",
+      "security": null,
+      "request": "POST /pcoip-client HTTP/1.1\r\nFrom: pcoip_client@teradici.com\r\nUser-Agent: PCoIPClient/1.0\r\nContent-Type: text/xml\r\nContent-Length:  337\r\n\r\n<PCOIP><HELLO version=\"1.0\" sessionIDHash=\"66840dda154e8a113c31dd0ad32f7f3a366a80e8136979d8f5a101d3d29d6f72\" spi=\"0\"><SESSION thumbprint=\"000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f\" serverName=\"server.example\" /><SIGNATURE>352c4e2f3f79110e90c289079a6545189f1ea09f220d5baf4500dae339ba8f68</SIGNATURE></HELLO></PCOIP>"
+    },
+    {
+      "kind": "hello",
+      "version": "1.0",
+      "hash_session_id": false,
+      "session_id": "0102030405060708",
+      "thumbprint": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "server_name": "server.example",
+      "connect_tag": "test-connect-tag",
+      "security": {
+        "salt": "AAECAwQFBgcICQoLDA0ODw==",
+        "public_key": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEaxfR8uEsQkf4vOblY6RA8ncDfYEt\n6zOg9KE5RdiYwpZP40Li/hp/m47n60p8D54WK84zV2sxXs7LtkBoN79R9Q==\n-----END PUBLIC KEY-----\n"
+      },
+      "request": "POST /pcoip-client HTTP/1.1\r\nFrom: pcoip_client@teradici.com\r\nUser-Agent: PCoIPClient/1.0\r\nContent-Type: text/xml\r\nContent-Length:  521\r\n\r\n<PCOIP><HELLO version=\"1.0\" sessionID=\"0102030405060708\" spi=\"0\"><SESSION thumbprint=\"000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f\" serverName=\"server.example\" /><SIGNATURE>352c4e2f3f79110e90c289079a6545189f1ea09f220d5baf4500dae339ba8f68</SIGNATURE><SECURITY salt=\"AAECAwQFBgcICQoLDA0ODw==\" public_key=\"-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEaxfR8uEsQkf4vOblY6RA8ncDfYEt\n6zOg9KE5RdiYwpZP40Li/hp/m47n60p8D54WK84zV2sxXs7LtkBoN79R9Q==\n-----END PUBLIC KEY-----\n\" /></HELLO></PCOIP>"
+    },
+    {
+      "kind": "reject",
+      "request": "POST /pcoip-client HTTP/1.1\r\nFrom: pcoip_client@teradici.com\r\nUser-Agent: PCoIPClient/1.0\r\nContent-Type: text/xml\r\nContent-Length:   25\r\n\r\n<PCOIP><REJECT /></PCOIP>"
+    }
+  ]
+}

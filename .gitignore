@@ -1,0 +1,25 @@
+# Tracked: the client's source and docs (rust/, native/, scripts/, top-level
+# notes). Everything else here is large research evidence, toolchains, build
+# output or private session data, kept on disk but out of Git.
+/rust/target/
+/tools/*
+!/tools/README.md
+!/tools/*release.json
+!/tools/jdk-url.txt
+/vendor/
+/analysis/
+/artifacts/
+/extracted/
+/work/
+/bin/
+/handoff-output/
+/SHA256SUMS
+/WORKSTATION.md
+/HANDOFF.md
+/SESSION_CONTEXT.md
+/LOCAL_PROGRESS.md
+/NEXT_CODEX_PROMPT.txt
+/.claude/settings.local.json
+__pycache__/
+*.pyc
+.DS_Store

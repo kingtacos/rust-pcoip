@@ -1,0 +1,48 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "method": "Original ARM64 encoder, using a zero-filled link/IP template and correctly packed Darwin stack arguments",
+  "fixtures": [
+    {
+      "fields": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hex": "00000000000000000000000000000000",
+      "scope": "16-byte protocol subheader; IP/Ethernet template and checksum excluded"
+    },
+    {
+      "fields": [
+        1,
+        2,
+        3,
+        4,
+        4660,
+        43981,
+        16909060,
+        2695938256
+      ],
+      "hex": "010203041234abcd01020304a0b0c0d0",
+      "scope": "16-byte protocol subheader; IP/Ethernet template and checksum excluded"
+    },
+    {
+      "fields": [
+        255,
+        255,
+        255,
+        255,
+        65535,
+        65535,
+        4294967295,
+        4294967295
+      ],
+      "hex": "ffffffffffffffffffffffffffffffff",
+      "scope": "16-byte protocol subheader; IP/Ethernet template and checksum excluded"
+    }
+  ]
+}

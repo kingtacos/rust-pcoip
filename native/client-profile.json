@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "source_version": "26.05.4",
+  "broker_product_name": "HP Anyware PCoIP Client",
+  "broker_product_version": "26.05.4",
+  "endpoint_version": [
+    26,
+    5,
+    4,
+    0
+  ],
+  "endpoint_branch": "@30f2317eca",
+  "endpoint_date_built": "2026-08-27T17:30:45Z",
+  "endpoint_firmware": "SoftPCoIP CPU-ID = 0x00003a00",
+  "endpoint_device_name": "Soft PCoIP for macOS on Apple Silicon",
+  "remaining": [
+    "Complete TLS behavior and vendor-specific differences beyond bounded handshakes",
+    "Official UI lifecycle dispatch and unusual URL/locale configurations",
+    "Native feature negotiation and supported feature behavior",
+    "Real broker authentication, desktop handoff and session interaction"
+  ],
+  "profile_source": "Installed connected Anyware Client26.05.4; supplied26.05.5 kept as separate evidence",
+  "tls_provider": "Source-built wolfSSL5.9.1 (not vendor engine/FIPS module)"
+}

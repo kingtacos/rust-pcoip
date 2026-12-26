@@ -1,0 +1,46 @@
+[package]
+name = "pcoip-rs"
+version = "0.1.0"
+edition = "2024"
+description = "PCoIP interoperability research: broker and session wire primitives"
+publish = false
+
+[[bin]]
+name = "pcoip-rs"
+path = "src/main.rs"
+required-features = ["network"]
+
+[features]
+default = ["network"]
+network = ["dep:reqwest", "dep:clap", "dep:serde_json", "dep:hex", "dep:rpassword", "dep:rustls", "dep:rustls-native-certs"]
+
+[dependencies]
+aes-gcm = "0.10"
+aes = "0.8"
+base64 = "0.22"
+clap = { optional = true, version = "4.5", features = ["derive"] }
+rand = "0.8"
+reqwest = { optional = true, version = "0.12", default-features = false, features = ["blocking", "rustls-tls-native-roots", "cookies"] }
+roxmltree = "0.20"
+rsa = { version = "0.9", features = ["pem"] }
+sha2 = "0.10"
+thiserror = "2"
+zeroize = { version = "1.8", features = ["derive"] }
+x509-cert = { version = "0.2", features = ["pem"] }
+der = { version = "0.7", features = ["pem"] }
+p256 = { version = "0.13", features = ["ecdh", "pem"] }
+pbkdf2 = "0.12"
+
+serde_json = { version = "1", optional = true }
+hex = { version = "0.4", optional = true }
+rpassword = { version = "7", optional = true }
+rustls = { version = "0.23", optional = true, default-features = false, features = ["ring", "std", "tls12"] }
+
+rustls-native-certs = { version = "=0.8.4", optional = true }
+
+[dev-dependencies]
+serde_json = "1"
+hex = "0.4"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+minifb = { version = "0.28", default-features = false, features = ["x11"] }

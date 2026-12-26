@@ -1,0 +1,27 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "method": "Original ARM64 KMP encoder executes with client auto-repeat and selected cursor bitmap formats enabled; unsupported optional features omitted.",
+  "fixtures": [
+    {
+      "cursor_formats": [],
+      "hex": "6d74797000000004000000046d656e6200000004000000016d656e6300000004000000006b6d70610000000100000000"
+    },
+    {
+      "cursor_formats": [
+        5
+      ],
+      "hex": "6d74797000000004000000046d656e6200000004000000016d656e6300000004000000006b6d706100000001000000006b6d70620000000105000000"
+    },
+    {
+      "cursor_formats": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "hex": "6d74797000000004000000046d656e6200000004000000016d656e6300000004000000006b6d706100000001000000006b6d7062000000060001020304050000"
+    }
+  ]
+}

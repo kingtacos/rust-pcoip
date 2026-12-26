@@ -1,0 +1,48 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "method": "Original ARM64 HDC send maps user and SCP header create serializes first three bytes; SCP data send primitive stubbed, fourth byte remains caller memory",
+  "fixtures": [
+    {
+      "hdc_user": 0,
+      "scp_user": 0,
+      "header_hex": "000000a5",
+      "reserved_initial": 165
+    },
+    {
+      "hdc_user": 1,
+      "scp_user": 1,
+      "header_hex": "010000a5",
+      "reserved_initial": 165
+    },
+    {
+      "hdc_user": 2,
+      "scp_user": 2,
+      "header_hex": "020000a5",
+      "reserved_initial": 165
+    },
+    {
+      "hdc_user": 3,
+      "scp_user": 3,
+      "header_hex": "030000a5",
+      "reserved_initial": 165
+    },
+    {
+      "hdc_user": 4,
+      "scp_user": 4,
+      "header_hex": "040000a5",
+      "reserved_initial": 165
+    },
+    {
+      "hdc_user": 5,
+      "scp_user": 5,
+      "header_hex": "050000a5",
+      "reserved_initial": 165
+    },
+    {
+      "hdc_user": 6,
+      "scp_user": 6,
+      "header_hex": "060000a5",
+      "reserved_initial": 165
+    }
+  ]
+}

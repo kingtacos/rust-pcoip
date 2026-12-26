@@ -1,0 +1,30 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "method": "Original ARM64 data_recv executes descriptor extraction; data queue primitive stubbed",
+  "fixtures": [
+    {
+      "descriptor_words": [
+        2149842432,
+        8421378
+      ],
+      "size": 3,
+      "tag_hex": "23fe0000808002"
+    },
+    {
+      "descriptor_words": [
+        4284826401,
+        2882400001
+      ],
+      "size": 1024,
+      "tag_hex": "654321abcdef01"
+    },
+    {
+      "descriptor_words": [
+        2147483648,
+        0
+      ],
+      "size": 1,
+      "tag_hex": "00000000000000"
+    }
+  ]
+}

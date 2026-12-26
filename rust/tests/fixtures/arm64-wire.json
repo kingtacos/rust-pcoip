@@ -1,0 +1,140 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "method": "Original arm64 machine code executed in Unicorn; only libc memory primitives and logging stubbed",
+  "stubbed_calls": [
+    "_bzero",
+    "_mTERA_EVENT_LOG_MESSAGE",
+    "_memcpy",
+    "_memset"
+  ],
+  "fixtures": [
+    {
+      "kind": "tlv32",
+      "tag": 1936943463,
+      "value": 3,
+      "hex": "737369670000000400000003"
+    },
+    {
+      "kind": "tlv32",
+      "tag": 1652122979,
+      "value": 305419896,
+      "hex": "627965630000000412345678"
+    },
+    {
+      "kind": "tlv32",
+      "tag": 4294967295,
+      "value": 0,
+      "hex": "ffffffff0000000400000000"
+    },
+    {
+      "kind": "tlv32",
+      "tag": 16909060,
+      "value": 4294967295,
+      "hex": "0102030400000004ffffffff"
+    },
+    {
+      "kind": "tlvraw",
+      "tag": 1952805748,
+      "payload": "00",
+      "hex": "746573740000000100000000"
+    },
+    {
+      "kind": "tlvraw",
+      "tag": 1952805748,
+      "payload": "0001",
+      "hex": "746573740000000200010000"
+    },
+    {
+      "kind": "tlvraw",
+      "tag": 1952805748,
+      "payload": "000102",
+      "hex": "746573740000000300010200"
+    },
+    {
+      "kind": "tlvraw",
+      "tag": 1952805748,
+      "payload": "00010203",
+      "hex": "746573740000000400010203"
+    },
+    {
+      "kind": "tlvraw",
+      "tag": 1952805748,
+      "payload": "0001020304",
+      "hex": "74657374000000050001020304000000"
+    },
+    {
+      "kind": "tlvraw",
+      "tag": 1952805748,
+      "payload": "00010203040506",
+      "hex": "74657374000000070001020304050600"
+    },
+    {
+      "kind": "tlvraw",
+      "tag": 1952805748,
+      "payload": "0001020304050607",
+      "hex": "74657374000000080001020304050607"
+    },
+    {
+      "kind": "tlvraw",
+      "tag": 1952805748,
+      "payload": "000102030405060708090a0b0c0d0e",
+      "hex": "746573740000000f000102030405060708090a0b0c0d0e00"
+    },
+    {
+      "kind": "tlvraw",
+      "tag": 1952805748,
+      "payload": "000102030405060708090a0b0c0d0e0f",
+      "hex": "7465737400000010000102030405060708090a0b0c0d0e0f"
+    },
+    {
+      "kind": "tlvraw",
+      "tag": 1952805748,
+      "payload": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfe",
+      "hex": "74657374000000ff000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfe00"
+    },
+    {
+      "kind": "ssig",
+      "message": "ack",
+      "hex": "737369670000000400000003"
+    },
+    {
+      "kind": "ssig",
+      "message": "bye_ok",
+      "hex": "737369670000000400000005"
+    },
+    {
+      "kind": "ssig",
+      "message": "ping",
+      "hex": "737369670000000400000006"
+    },
+    {
+      "kind": "ssig",
+      "message": "pong",
+      "hex": "737369670000000400000007"
+    },
+    {
+      "kind": "ssig",
+      "message": "bye",
+      "reason": 0,
+      "hex": "737369670000000400000004627965630000000400000000"
+    },
+    {
+      "kind": "ssig",
+      "message": "bye",
+      "reason": 1,
+      "hex": "737369670000000400000004627965630000000400000001"
+    },
+    {
+      "kind": "ssig",
+      "message": "bye",
+      "reason": 305419896,
+      "hex": "737369670000000400000004627965630000000412345678"
+    },
+    {
+      "kind": "ssig",
+      "message": "bye",
+      "reason": 4294967295,
+      "hex": "7373696700000004000000046279656300000004ffffffff"
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "binary": "analysis/slices/PCoIPCore.arm64 (supplied 26.05.5)",
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "entrypoint": "0x106a50 send_ack_msg",
+  "encoder": "0xf4f9c mgmt_img_slice_ack_encode",
+  "scope": "Original instructions with synthetic service block; external calls stubbed; ufcc_send captured and not executed. No network, decoder or server.",
+  "cases": [
+    {
+      "case": "single_ok",
+      "expected_index": 5,
+      "counter_before": 4660,
+      "counter_after": 4661,
+      "rate_stub": 74565,
+      "slots_before": {
+        "5": [
+          1,
+          1
+        ]
+      },
+      "nonzero_states_after": {
+        "5": 1
+      },
+      "extra_words": [],
+      "user": 2,
+      "length": 44,
+      "apdu": "0000000840230100341277050100000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "case": "loss_then_ok",
+      "expected_index": 5,
+      "counter_before": 4660,
+      "counter_after": 4661,
+      "rate_stub": 74565,
+      "slots_before": {
+        "3": [
+          2,
+          1
+        ],
+        "4": [
+          1,
+          1
+        ],
+        "5": [
+          1,
+          1
+        ]
+      },
+      "nonzero_states_after": {
+        "3": 2,
+        "4": 1,
+        "5": 1
+      },
+      "extra_words": [],
+      "user": 2,
+      "length": 44,
+      "apdu": "0000000840230100341277050104010302000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "case": "skip_not_pending",
+      "expected_index": 5,
+      "counter_before": 4660,
+      "counter_after": 4661,
+      "rate_stub": 74565,
+      "slots_before": {
+        "3": [
+          2,
+          1
+        ],
+        "4": [
+          1,
+          0
+        ],
+        "5": [
+          1,
+          1
+        ]
+      },
+      "nonzero_states_after": {
+        "3": 2,
+        "4": 1,
+        "5": 1
+      },
+      "extra_words": [],
+      "user": 2,
+      "length": 44,
+      "apdu": "0000000840230100341277050103020000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "case": "awaiting_stops",
+      "expected_index": 5,
+      "counter_before": 4660,
+      "counter_after": 4661,
+      "rate_stub": 74565,
+      "slots_before": {
+        "3": [
+          2,
+          1
+        ],
+        "4": [
+          11,
+          0
+        ],
+        "5": [
+          3,
+          1
+        ]
+      },
+      "nonzero_states_after": {
+        "3": 2,
+        "4": 11,
+        "5": 3
+      },
+      "extra_words": [],
+      "user": 2,
+      "length": 44,
+      "apdu": "0000000840230100341277050300000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "case": "wraparound",
+      "expected_index": 1,
+      "counter_before": 4660,
+      "counter_after": 4661,
+      "rate_stub": 74565,
+      "slots_before": {
+        "254": [
+          4,
+          1
+        ],
+        "255": [
+          1,
+          1
+        ],
+        "0": [
+          2,
+          1
+        ],
+        "1": [
+          1,
+          1
+        ]
+      },
+      "nonzero_states_after": {
+        "0": 2,
+        "1": 1,
+        "254": 4,
+        "255": 1
+      },
+      "extra_words": [],
+      "user": 2,
+      "length": 44,
+      "apdu": "000000084023010034127701010002ff01fe0400000000000000000000000000000000000000000000000000"
+    },
+    {
+      "case": "cache_miss_extra",
+      "expected_index": 9,
+      "counter_before": 4660,
+      "counter_after": 4661,
+      "rate_stub": 74565,
+      "slots_before": {
+        "9": [
+          5,
+          1
+        ]
+      },
+      "nonzero_states_after": {
+        "9": 5
+      },
+      "extra_words": [
+        16909060,
+        2695938256
+      ],
+      "user": 2,
+      "length": 53,
+      "apdu": "00000008402301003412770905000000000000000000000000000000000000000000000000000000000000000204030201d0c0b0a0"
+    },
+    {
+      "case": "seventeen_pending",
+      "expected_index": 20,
+      "counter_before": 4660,
+      "counter_after": 4661,
+      "rate_stub": 74565,
+      "slots_before": {
+        "2": [
+          1,
+          1
+        ],
+        "3": [
+          1,
+          1
+        ],
+        "4": [
+          1,
+          1
+        ],
+        "5": [
+          1,
+          1
+        ],
+        "6": [
+          1,
+          1
+        ],
+        "7": [
+          1,
+          1
+        ],
+        "8": [
+          1,
+          1
+        ],
+        "9": [
+          1,
+          1
+        ],
+        "10": [
+          1,
+          1
+        ],
+        "11": [
+          1,
+          1
+        ],
+        "12": [
+          1,
+          1
+        ],
+        "13": [
+          1,
+          1
+        ],
+        "14": [
+          1,
+          1
+        ],
+        "15": [
+          1,
+          1
+        ],
+        "16": [
+          1,
+          1
+        ],
+        "17": [
+          1,
+          1
+        ],
+        "18": [
+          1,
+          1
+        ],
+        "19": [
+          1,
+          1
+        ],
+        "20": [
+          1,
+          1
+        ]
+      },
+      "nonzero_states_after": {
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "16": 1,
+        "17": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1
+      },
+      "extra_words": [],
+      "user": 2,
+      "length": 44,
+      "apdu": "0000000840230100341277140113011201110110010f010e010d010c010b010a010901080107010601050100"
+    }
+  ]
+}

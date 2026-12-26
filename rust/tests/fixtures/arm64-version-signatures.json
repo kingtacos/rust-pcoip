@@ -1,0 +1,35 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "method": "Original ARM64 VERSION validator executed with SHA-256 callbacks and libc stubs. Both valid and corrupted signatures checked.",
+  "fixtures": [
+    {
+      "name": "direct",
+      "connect_tag": "session-secret",
+      "requested": "1.0",
+      "negotiated": "1.1",
+      "intermediaries": [],
+      "requested_signature": "6943531a151d9aa247eb718b5acba8d4e84f0febeae75cc330ae7b0e8f69a0bb",
+      "negotiated_signature": "e85e68aebf4e7bf0cb054acb6c563260de0881df02028f4f5c3bd31be67b2d54",
+      "native_success": 0,
+      "native_bad_requested": 4294966690,
+      "native_bad_negotiated": 4294966691
+    },
+    {
+      "name": "gateway",
+      "connect_tag": "session-secret",
+      "requested": "1.0",
+      "negotiated": "1.1",
+      "intermediaries": [
+        {
+          "name": "gateway.test",
+          "version": "1.1"
+        }
+      ],
+      "requested_signature": "b0cb1f1b68507ee3d1a97d68766e252b53654140c036c8b75210c559eb4e4bb9",
+      "negotiated_signature": "cd1efb7fdc9b886ae4ce728baab9e28f20eadd1ca14b07afa8771b46c6f96575",
+      "native_success": 0,
+      "native_bad_requested": 4294966690,
+      "native_bad_negotiated": 4294966691
+    }
+  ]
+}

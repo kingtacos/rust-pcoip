@@ -1,0 +1,30 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "method": "Original ARM64 SET_KBD_RATE receive handler validates length, decodes/clamps timing, stores callback state; callback absent.",
+  "fixtures": [
+    {
+      "client_auto_repeat": true,
+      "hex": "000a0006000004d2003201f4",
+      "interval_ms": 50,
+      "delay_ms": 500
+    },
+    {
+      "client_auto_repeat": true,
+      "hex": "000a0006000004d200010001",
+      "interval_ms": 30,
+      "delay_ms": 200
+    },
+    {
+      "client_auto_repeat": true,
+      "hex": "000a0006000004d2ffffffff",
+      "interval_ms": 65535,
+      "delay_ms": 65535
+    },
+    {
+      "client_auto_repeat": false,
+      "hex": "000a0006000004d2003201f4",
+      "interval_ms": 65535,
+      "delay_ms": 65535
+    }
+  ]
+}

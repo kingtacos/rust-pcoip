@@ -1,0 +1,1379 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "scope": "Original 26.05.5 ARM64 instructions; synthetic lists/state and intercepted list access/mutex/logging/descriptor sizing. No networking.",
+  "runs": [
+    {
+      "ack": 65535,
+      "sequences": [
+        1,
+        2,
+        5
+      ],
+      "runs": [
+        1,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "ack": 100,
+      "sequences": [
+        103,
+        104,
+        108
+      ],
+      "runs": [
+        2,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "ack": 65534,
+      "sequences": [
+        0,
+        1,
+        4
+      ],
+      "runs": [
+        1,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "ack": 0,
+      "sequences": [
+        300
+      ],
+      "runs": [
+        255,
+        1
+      ]
+    },
+    {
+      "ack": 0,
+      "sequences": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259
+      ],
+      "runs": [
+        1,
+        255
+      ]
+    },
+    {
+      "ack": 0,
+      "sequences": [],
+      "runs": []
+    }
+  ],
+  "encode": [
+    {
+      "ack": 65535,
+      "sequences": [
+        1,
+        2,
+        5
+      ],
+      "flags": 2,
+      "byte3": 4,
+      "body": [
+        1,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "ack": 65535,
+      "sequences": [
+        1,
+        2,
+        5
+      ],
+      "flags": 6,
+      "byte3": 4,
+      "body": [
+        1,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "ack": 65535,
+      "sequences": [
+        1,
+        2,
+        5
+      ],
+      "flags": 3,
+      "byte3": 33,
+      "body": []
+    },
+    {
+      "ack": 65535,
+      "sequences": [
+        1,
+        2,
+        5
+      ],
+      "flags": 11,
+      "byte3": 33,
+      "body": []
+    },
+    {
+      "ack": 10,
+      "sequences": [
+        11,
+        12
+      ],
+      "flags": 2,
+      "byte3": 2,
+      "body": [
+        0,
+        2
+      ]
+    },
+    {
+      "ack": 10,
+      "sequences": [
+        11,
+        12
+      ],
+      "flags": 6,
+      "byte3": 2,
+      "body": [
+        0,
+        2
+      ]
+    },
+    {
+      "ack": 10,
+      "sequences": [
+        11,
+        12
+      ],
+      "flags": 3,
+      "byte3": 32,
+      "body": []
+    },
+    {
+      "ack": 10,
+      "sequences": [
+        11,
+        12
+      ],
+      "flags": 11,
+      "byte3": 32,
+      "body": []
+    },
+    {
+      "ack": 0,
+      "sequences": [
+        20
+      ],
+      "flags": 2,
+      "byte3": 2,
+      "body": [
+        19,
+        1
+      ]
+    },
+    {
+      "ack": 0,
+      "sequences": [
+        20
+      ],
+      "flags": 6,
+      "byte3": 2,
+      "body": [
+        19,
+        1
+      ]
+    },
+    {
+      "ack": 0,
+      "sequences": [
+        20
+      ],
+      "flags": 3,
+      "byte3": 15,
+      "body": []
+    },
+    {
+      "ack": 0,
+      "sequences": [
+        20
+      ],
+      "flags": 11,
+      "byte3": 15,
+      "body": []
+    },
+    {
+      "ack": 0,
+      "sequences": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "flags": 2,
+      "byte3": 2,
+      "body": [
+        1,
+        28
+      ]
+    },
+    {
+      "ack": 0,
+      "sequences": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "flags": 6,
+      "byte3": 2,
+      "body": [
+        1,
+        28
+      ]
+    },
+    {
+      "ack": 0,
+      "sequences": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "flags": 3,
+      "byte3": 241,
+      "body": []
+    },
+    {
+      "ack": 0,
+      "sequences": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "flags": 11,
+      "byte3": 241,
+      "body": []
+    },
+    {
+      "ack": 0,
+      "sequences": [],
+      "flags": 2,
+      "byte3": 0,
+      "body": []
+    },
+    {
+      "ack": 0,
+      "sequences": [],
+      "flags": 6,
+      "byte3": 0,
+      "body": []
+    },
+    {
+      "ack": 0,
+      "sequences": [],
+      "flags": 3,
+      "byte3": 0,
+      "body": []
+    },
+    {
+      "ack": 0,
+      "sequences": [],
+      "flags": 11,
+      "byte3": 0,
+      "body": []
+    }
+  ],
+  "receive": [
+    {
+      "ack": 65535,
+      "tx_initial": 0,
+      "byte3": 33,
+      "flags": 7,
+      "body": [],
+      "received": [],
+      "retransmit": []
+    },
+    {
+      "ack": 0,
+      "tx_initial": 0,
+      "byte3": 6,
+      "flags": 6,
+      "body": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "received": [
+        0,
+        2,
+        3,
+        6
+      ],
+      "retransmit": [
+        1,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "ack": 0,
+      "tx_initial": 0,
+      "byte3": 3,
+      "flags": 6,
+      "body": [
+        1,
+        1,
+        1
+      ],
+      "received": [
+        0
+      ],
+      "retransmit": []
+    },
+    {
+      "ack": 0,
+      "tx_initial": 0,
+      "byte3": 33,
+      "flags": 7,
+      "body": [],
+      "received": [
+        0,
+        2,
+        3
+      ],
+      "retransmit": [
+        1
+      ]
+    },
+    {
+      "ack": 0,
+      "tx_initial": 0,
+      "byte3": 0,
+      "flags": 6,
+      "body": [],
+      "received": [
+        0
+      ],
+      "retransmit": []
+    },
+    {
+      "ack": 8,
+      "tx_initial": 0,
+      "byte3": 33,
+      "flags": 7,
+      "body": [],
+      "received": [],
+      "retransmit": []
+    },
+    {
+      "ack": 65534,
+      "tx_initial": 65534,
+      "byte3": 4,
+      "flags": 6,
+      "body": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "received": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "retransmit": [
+        1,
+        4
+      ]
+    }
+  ],
+  "transport_headers": [
+    {
+      "channel": 2,
+      "ecn": 0,
+      "priority": 2,
+      "control": null,
+      "header": 2231369728
+    },
+    {
+      "channel": 2,
+      "ecn": 0,
+      "priority": 2,
+      "control": 2,
+      "header": 2233466880
+    },
+    {
+      "channel": 2,
+      "ecn": 0,
+      "priority": 2,
+      "control": 4,
+      "header": 2233466880
+    },
+    {
+      "channel": 2,
+      "ecn": 0,
+      "priority": 2,
+      "control": 256,
+      "header": 2275409920
+    },
+    {
+      "channel": 2,
+      "ecn": 1,
+      "priority": 2,
+      "control": null,
+      "header": 2499805184
+    },
+    {
+      "channel": 2,
+      "ecn": 1,
+      "priority": 2,
+      "control": 2,
+      "header": 2501902336
+    },
+    {
+      "channel": 2,
+      "ecn": 1,
+      "priority": 2,
+      "control": 4,
+      "header": 2501902336
+    },
+    {
+      "channel": 2,
+      "ecn": 1,
+      "priority": 2,
+      "control": 256,
+      "header": 2543845376
+    },
+    {
+      "channel": 4,
+      "ecn": 0,
+      "priority": 2,
+      "control": null,
+      "header": 2227634176
+    },
+    {
+      "channel": 4,
+      "ecn": 0,
+      "priority": 2,
+      "control": 2,
+      "header": 2233466880
+    },
+    {
+      "channel": 4,
+      "ecn": 0,
+      "priority": 2,
+      "control": 4,
+      "header": 2233466880
+    },
+    {
+      "channel": 4,
+      "ecn": 0,
+      "priority": 2,
+      "control": 256,
+      "header": 2275409920
+    },
+    {
+      "channel": 4,
+      "ecn": 1,
+      "priority": 2,
+      "control": null,
+      "header": 2496069632
+    },
+    {
+      "channel": 4,
+      "ecn": 1,
+      "priority": 2,
+      "control": 2,
+      "header": 2501902336
+    },
+    {
+      "channel": 4,
+      "ecn": 1,
+      "priority": 2,
+      "control": 4,
+      "header": 2501902336
+    },
+    {
+      "channel": 4,
+      "ecn": 1,
+      "priority": 2,
+      "control": 256,
+      "header": 2543845376
+    },
+    {
+      "channel": 6,
+      "ecn": 0,
+      "priority": 2,
+      "control": null,
+      "header": 2227765248
+    },
+    {
+      "channel": 6,
+      "ecn": 0,
+      "priority": 2,
+      "control": 2,
+      "header": 2233466880
+    },
+    {
+      "channel": 6,
+      "ecn": 0,
+      "priority": 2,
+      "control": 4,
+      "header": 2233466880
+    },
+    {
+      "channel": 6,
+      "ecn": 0,
+      "priority": 2,
+      "control": 256,
+      "header": 2275409920
+    },
+    {
+      "channel": 6,
+      "ecn": 1,
+      "priority": 2,
+      "control": null,
+      "header": 2496200704
+    },
+    {
+      "channel": 6,
+      "ecn": 1,
+      "priority": 2,
+      "control": 2,
+      "header": 2501902336
+    },
+    {
+      "channel": 6,
+      "ecn": 1,
+      "priority": 2,
+      "control": 4,
+      "header": 2501902336
+    },
+    {
+      "channel": 6,
+      "ecn": 1,
+      "priority": 2,
+      "control": 256,
+      "header": 2543845376
+    },
+    {
+      "channel": 7,
+      "ecn": 0,
+      "priority": 2,
+      "control": null,
+      "header": 2231894016
+    },
+    {
+      "channel": 7,
+      "ecn": 0,
+      "priority": 2,
+      "control": 2,
+      "header": 2233466880
+    },
+    {
+      "channel": 7,
+      "ecn": 0,
+      "priority": 2,
+      "control": 4,
+      "header": 2233466880
+    },
+    {
+      "channel": 7,
+      "ecn": 0,
+      "priority": 2,
+      "control": 256,
+      "header": 2275409920
+    },
+    {
+      "channel": 7,
+      "ecn": 1,
+      "priority": 2,
+      "control": null,
+      "header": 2500329472
+    },
+    {
+      "channel": 7,
+      "ecn": 1,
+      "priority": 2,
+      "control": 2,
+      "header": 2501902336
+    },
+    {
+      "channel": 7,
+      "ecn": 1,
+      "priority": 2,
+      "control": 4,
+      "header": 2501902336
+    },
+    {
+      "channel": 7,
+      "ecn": 1,
+      "priority": 2,
+      "control": 256,
+      "header": 2543845376
+    },
+    {
+      "channel": 8,
+      "ecn": 0,
+      "priority": 2,
+      "control": null,
+      "header": 2273378304
+    },
+    {
+      "channel": 8,
+      "ecn": 0,
+      "priority": 2,
+      "control": 2,
+      "header": 2233466880
+    },
+    {
+      "channel": 8,
+      "ecn": 0,
+      "priority": 2,
+      "control": 4,
+      "header": 2233466880
+    },
+    {
+      "channel": 8,
+      "ecn": 0,
+      "priority": 2,
+      "control": 256,
+      "header": 2275409920
+    },
+    {
+      "channel": 8,
+      "ecn": 1,
+      "priority": 2,
+      "control": null,
+      "header": 2541813760
+    },
+    {
+      "channel": 8,
+      "ecn": 1,
+      "priority": 2,
+      "control": 2,
+      "header": 2501902336
+    },
+    {
+      "channel": 8,
+      "ecn": 1,
+      "priority": 2,
+      "control": 4,
+      "header": 2501902336
+    },
+    {
+      "channel": 8,
+      "ecn": 1,
+      "priority": 2,
+      "control": 256,
+      "header": 2543845376
+    },
+    {
+      "channel": 9,
+      "ecn": 0,
+      "priority": 2,
+      "control": null,
+      "header": 2231500800
+    },
+    {
+      "channel": 9,
+      "ecn": 0,
+      "priority": 2,
+      "control": 2,
+      "header": 2233466880
+    },
+    {
+      "channel": 9,
+      "ecn": 0,
+      "priority": 2,
+      "control": 4,
+      "header": 2233466880
+    },
+    {
+      "channel": 9,
+      "ecn": 0,
+      "priority": 2,
+      "control": 256,
+      "header": 2275409920
+    },
+    {
+      "channel": 9,
+      "ecn": 1,
+      "priority": 2,
+      "control": null,
+      "header": 2499936256
+    },
+    {
+      "channel": 9,
+      "ecn": 1,
+      "priority": 2,
+      "control": 2,
+      "header": 2501902336
+    },
+    {
+      "channel": 9,
+      "ecn": 1,
+      "priority": 2,
+      "control": 4,
+      "header": 2501902336
+    },
+    {
+      "channel": 9,
+      "ecn": 1,
+      "priority": 2,
+      "control": 256,
+      "header": 2543845376
+    },
+    {
+      "channel": 10,
+      "ecn": 0,
+      "priority": 2,
+      "control": null,
+      "header": 2235760640
+    },
+    {
+      "channel": 10,
+      "ecn": 0,
+      "priority": 2,
+      "control": 2,
+      "header": 2233466880
+    },
+    {
+      "channel": 10,
+      "ecn": 0,
+      "priority": 2,
+      "control": 4,
+      "header": 2233466880
+    },
+    {
+      "channel": 10,
+      "ecn": 0,
+      "priority": 2,
+      "control": 256,
+      "header": 2275409920
+    },
+    {
+      "channel": 10,
+      "ecn": 1,
+      "priority": 2,
+      "control": null,
+      "header": 2504196096
+    },
+    {
+      "channel": 10,
+      "ecn": 1,
+      "priority": 2,
+      "control": 2,
+      "header": 2501902336
+    },
+    {
+      "channel": 10,
+      "ecn": 1,
+      "priority": 2,
+      "control": 4,
+      "header": 2501902336
+    },
+    {
+      "channel": 10,
+      "ecn": 1,
+      "priority": 2,
+      "control": 256,
+      "header": 2543845376
+    },
+    {
+      "channel": 11,
+      "ecn": 0,
+      "priority": 2,
+      "control": null,
+      "header": 2235760640
+    },
+    {
+      "channel": 11,
+      "ecn": 0,
+      "priority": 2,
+      "control": 2,
+      "header": 2233466880
+    },
+    {
+      "channel": 11,
+      "ecn": 0,
+      "priority": 2,
+      "control": 4,
+      "header": 2233466880
+    },
+    {
+      "channel": 11,
+      "ecn": 0,
+      "priority": 2,
+      "control": 256,
+      "header": 2275409920
+    },
+    {
+      "channel": 11,
+      "ecn": 1,
+      "priority": 2,
+      "control": null,
+      "header": 2504196096
+    },
+    {
+      "channel": 11,
+      "ecn": 1,
+      "priority": 2,
+      "control": 2,
+      "header": 2501902336
+    },
+    {
+      "channel": 11,
+      "ecn": 1,
+      "priority": 2,
+      "control": 4,
+      "header": 2501902336
+    },
+    {
+      "channel": 11,
+      "ecn": 1,
+      "priority": 2,
+      "control": 256,
+      "header": 2543845376
+    },
+    {
+      "channel": 12,
+      "ecn": 0,
+      "priority": 2,
+      "control": null,
+      "header": 2214592512
+    },
+    {
+      "channel": 12,
+      "ecn": 0,
+      "priority": 2,
+      "control": 2,
+      "header": 2233466880
+    },
+    {
+      "channel": 12,
+      "ecn": 0,
+      "priority": 2,
+      "control": 4,
+      "header": 2233466880
+    },
+    {
+      "channel": 12,
+      "ecn": 0,
+      "priority": 2,
+      "control": 256,
+      "header": 2275409920
+    },
+    {
+      "channel": 12,
+      "ecn": 1,
+      "priority": 2,
+      "control": null,
+      "header": 2483027968
+    },
+    {
+      "channel": 12,
+      "ecn": 1,
+      "priority": 2,
+      "control": 2,
+      "header": 2501902336
+    },
+    {
+      "channel": 12,
+      "ecn": 1,
+      "priority": 2,
+      "control": 4,
+      "header": 2501902336
+    },
+    {
+      "channel": 12,
+      "ecn": 1,
+      "priority": 2,
+      "control": 256,
+      "header": 2543845376
+    },
+    {
+      "channel": 13,
+      "ecn": 0,
+      "priority": 2,
+      "control": null,
+      "header": 2235826176
+    },
+    {
+      "channel": 13,
+      "ecn": 0,
+      "priority": 2,
+      "control": 2,
+      "header": 2233466880
+    },
+    {
+      "channel": 13,
+      "ecn": 0,
+      "priority": 2,
+      "control": 4,
+      "header": 2233466880
+    },
+    {
+      "channel": 13,
+      "ecn": 0,
+      "priority": 2,
+      "control": 256,
+      "header": 2275409920
+    },
+    {
+      "channel": 13,
+      "ecn": 1,
+      "priority": 2,
+      "control": null,
+      "header": 2504261632
+    },
+    {
+      "channel": 13,
+      "ecn": 1,
+      "priority": 2,
+      "control": 2,
+      "header": 2501902336
+    },
+    {
+      "channel": 13,
+      "ecn": 1,
+      "priority": 2,
+      "control": 4,
+      "header": 2501902336
+    },
+    {
+      "channel": 13,
+      "ecn": 1,
+      "priority": 2,
+      "control": 256,
+      "header": 2543845376
+    },
+    {
+      "channel": 16,
+      "ecn": 0,
+      "priority": 2,
+      "control": null,
+      "header": 2227634176
+    },
+    {
+      "channel": 16,
+      "ecn": 0,
+      "priority": 2,
+      "control": 2,
+      "header": 2233466880
+    },
+    {
+      "channel": 16,
+      "ecn": 0,
+      "priority": 2,
+      "control": 4,
+      "header": 2233466880
+    },
+    {
+      "channel": 16,
+      "ecn": 0,
+      "priority": 2,
+      "control": 256,
+      "header": 2275409920
+    },
+    {
+      "channel": 16,
+      "ecn": 1,
+      "priority": 2,
+      "control": null,
+      "header": 2496069632
+    },
+    {
+      "channel": 16,
+      "ecn": 1,
+      "priority": 2,
+      "control": 2,
+      "header": 2501902336
+    },
+    {
+      "channel": 16,
+      "ecn": 1,
+      "priority": 2,
+      "control": 4,
+      "header": 2501902336
+    },
+    {
+      "channel": 16,
+      "ecn": 1,
+      "priority": 2,
+      "control": 256,
+      "header": 2543845376
+    }
+  ]
+}

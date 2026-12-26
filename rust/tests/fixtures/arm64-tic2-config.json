@@ -1,0 +1,34 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "address": "0x33c938",
+  "method": "Original ARM64 CODEC_CONFIG update executes. Only virtual DataTag reader returns the supplied fixed-length wire bytes; no decoder or matcher executes.",
+  "fixtures": [
+    {
+      "version": 1006,
+      "wire_hex": "e3f405162738495a6b7c8d9eafc0d1e2f30415263748596a7b8c9daebfd0e1f2031425364758697a",
+      "previous_state_hex": "808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7",
+      "native_state_hex": "01810516273886876b7c8d9eafc0d1e2f30415263748596a010000009c9d9e9f031425364758697a",
+      "read_lengths": [
+        40
+      ]
+    },
+    {
+      "version": 1007,
+      "wire_hex": "e3f405162738495a6b7c8d9eafc0d1e2f30415263748596a7b8c9daebfd0e1f2",
+      "previous_state_hex": "808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7",
+      "native_state_hex": "01810516273886876b7c8d9eafc0d1e29091929394959697010000009c9d9e9f7b8c9daebfd0e1f2",
+      "read_lengths": [
+        32
+      ]
+    },
+    {
+      "version": 1008,
+      "wire_hex": "e3f405162738495a6b7c8d9eafc0d1e2f30415263748596a7b8c9daebfd0e1f2031425364758697a",
+      "previous_state_hex": "808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7",
+      "native_state_hex": "01810516273886876b7c8d9eafc0d1e29091929394959697010314009c9d9e9f7b8c9daebfd0e1f2",
+      "read_lengths": [
+        40
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "method": "Original ARM64 general offer encoder with supported legacy-data/UDP/AES256 packet preference enabled; general prefix omitted.",
+  "mtu": 1400,
+  "hex": "70656e630000000100000000706361700000000101000000706d74750000000400000578707072660000000301010200"
+}

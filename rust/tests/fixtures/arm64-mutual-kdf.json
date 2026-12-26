@@ -1,0 +1,28 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "method": "Original ARM64 session-key derivation executes; ECDH shared secret and base64 decoder are stubbed; PBKDF2 hook captures native inputs and computes SHA-256 output with Python hashlib/OpenSSL. This validates KDF construction, not native ECDH.",
+  "fixtures": [
+    {
+      "connect_tag": "test-tag",
+      "local_salt": "000102030405060708090a0b0c0d0e0f",
+      "peer_salt": "101112131415161718191a1b1c1d1e1f",
+      "shared_secret": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "password": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f746573742d74616710101010101010101010101010101010",
+      "salt": "10101010101010101010101010101010",
+      "iterations": 10000,
+      "length": 32,
+      "key": "68ae90c415169e2a0e4e82005cf6e1604d4bf642bcbf56245141c2c89f0b1213"
+    },
+    {
+      "connect_tag": "longer-test-connect-tag",
+      "local_salt": "00000000000000000000000000000000",
+      "peer_salt": "ffffffffffffffffffffffffffffffff",
+      "shared_secret": "0707070707070707070707070707070707070707070707070707070707070707",
+      "password": "07070707070707070707070707070707070707070707070707070707070707076c6f6e6765722d746573742d636f6e6e6563742d746167ffffffffffffffffffffffffffffffff",
+      "salt": "ffffffffffffffffffffffffffffffff",
+      "iterations": 10000,
+      "length": 32,
+      "key": "3300d6a680a88cae7d06a5c82f9f601351bd67b85710307b02fd5282f0a5e6f0"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "method": "Original ARM64 tera_rtos_time_get conversion; internal monotonic clock call stubbed with timespec",
+  "fixtures": [
+    {
+      "seconds": 0,
+      "nanoseconds": 999999,
+      "timestamp": 0
+    },
+    {
+      "seconds": 1,
+      "nanoseconds": 123456789,
+      "timestamp": 1123
+    },
+    {
+      "seconds": 4294967,
+      "nanoseconds": 296000000,
+      "timestamp": 0
+    },
+    {
+      "seconds": 4294967,
+      "nanoseconds": 297000000,
+      "timestamp": 1
+    },
+    {
+      "seconds": 86400,
+      "nanoseconds": 999999999,
+      "timestamp": 86400999
+    }
+  ]
+}

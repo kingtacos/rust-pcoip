@@ -1,0 +1,30 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "method": "Original ARM64 KMP activation function, no registered application callback; logging stubbed",
+  "fixtures": [
+    {
+      "value": 0,
+      "active_byte": 0
+    },
+    {
+      "value": 1,
+      "active_byte": 1
+    },
+    {
+      "value": 2,
+      "active_byte": 2
+    },
+    {
+      "value": 255,
+      "active_byte": 255
+    },
+    {
+      "value": 256,
+      "active_byte": 0
+    },
+    {
+      "value": 2882400001,
+      "active_byte": 1
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "fixtures": [
+    {
+      "tag": "SCS1AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh+BICEiIyQlJicoKSorLC0uLzAxMjM0NTY3ODk6Ozw9Pj9aAAECAwQFBgc=",
+      "status": 0,
+      "session_id": "0001020304050607",
+      "scramble": "303132333435363738393a3b3c3d3e3f101112131415161718191a1b1c1d1e1f",
+      "flags": 1
+    },
+    {
+      "tag": "SCS1AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8AICEiIyQlJicoKSorLC0uLzAxMjM0NTY3ODk6Ozw9Pj8AAAECAwQFBgc=",
+      "status": 4294966796,
+      "session_id": "0001020304050607",
+      "scramble": "303132333435363738393a3b3c3d3e3f101112131415161718191a1b1c1d1e1f",
+      "flags": 0
+    },
+    {
+      "tag": "SCS2AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8DICEiIyQlJicoKSorLC0uLzAxMjM0NTY3ODk6Ozw9Pj8AAAECAwQFBgc=",
+      "status": 0,
+      "session_id": "0001020304050607",
+      "scramble": "303132333435363738393a3b3c3d3e3f101112131415161718191a1b1c1d1e1f",
+      "flags": 3
+    }
+  ]
+}

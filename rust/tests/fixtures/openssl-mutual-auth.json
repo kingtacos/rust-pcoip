@@ -1,0 +1,23 @@
+{
+  "method": "Independent Python cryptography/OpenSSL P-256 ECDH and hashlib PBKDF2 vectors using the recovered construction",
+  "fixtures": [
+    {
+      "secret": "0000000000000000000000000000000000000000000000000000000000000001",
+      "peer_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEfPJ7GI0DT36KUjgDBLUaw8CJaeJ3\n8hs1pgtI/EdmmXgHd1UQ247QQCk9msafdDDbun2t5jzpgimeBLedInhz0Q==\n-----END PUBLIC KEY-----\n",
+      "connect_tag": "test-tag",
+      "local_salt": "000102030405060708090a0b0c0d0e0f",
+      "peer_salt": "EBESExQVFhcYGRobHB0eHw==",
+      "shared": "7cf27b188d034f7e8a52380304b51ac3c08969e277f21b35a60b48fc47669978",
+      "key": "8193ce6d14a95a656a37ecc550c6d39ee844310214a5a01013197b41010330d0"
+    },
+    {
+      "secret": "0000000000000000000000000000000000000000000000000000000000000007",
+      "peer_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEPtETt4g7TFkGODedsMIc2hZ0LtAl\nUEi/QzOR03S8IdGQmSCazMTIoiTIQ6+k9MaKCQ0E2l6Yidri+O786Co3QA==\n-----END PUBLIC KEY-----\n",
+      "connect_tag": "test-tag",
+      "local_salt": "000102030405060708090a0b0c0d0e0f",
+      "peer_salt": "EBESExQVFhcYGRobHB0eHw==",
+      "shared": "5821b002dba277251a9d18eb72d5c720f4efe021b38029c017d871340893be7b",
+      "key": "6b96e0c9a2d85f233ee745e3353f651f509d1f9bdc86870caa749be34672c6f8"
+    }
+  ]
+}

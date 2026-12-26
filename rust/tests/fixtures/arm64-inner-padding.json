@@ -1,0 +1,81 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "method": "Original ARM64 instructions 0x127354..0x1273d8, encrypted mode with a single final descriptor; no packet builder, allocator, or network",
+  "fixtures": [
+    {
+      "body_length": 0,
+      "padding": 12,
+      "padded_body_length": 12
+    },
+    {
+      "body_length": 1,
+      "padding": 11,
+      "padded_body_length": 12
+    },
+    {
+      "body_length": 11,
+      "padding": 1,
+      "padded_body_length": 12
+    },
+    {
+      "body_length": 12,
+      "padding": 0,
+      "padded_body_length": 12
+    },
+    {
+      "body_length": 13,
+      "padding": 15,
+      "padded_body_length": 28
+    },
+    {
+      "body_length": 15,
+      "padding": 13,
+      "padded_body_length": 28
+    },
+    {
+      "body_length": 16,
+      "padding": 12,
+      "padded_body_length": 28
+    },
+    {
+      "body_length": 27,
+      "padding": 1,
+      "padded_body_length": 28
+    },
+    {
+      "body_length": 28,
+      "padding": 0,
+      "padded_body_length": 28
+    },
+    {
+      "body_length": 29,
+      "padding": 15,
+      "padded_body_length": 44
+    },
+    {
+      "body_length": 139,
+      "padding": 1,
+      "padded_body_length": 140
+    },
+    {
+      "body_length": 140,
+      "padding": 0,
+      "padded_body_length": 140
+    },
+    {
+      "body_length": 141,
+      "padding": 15,
+      "padded_body_length": 156
+    },
+    {
+      "body_length": 142,
+      "padding": 14,
+      "padded_body_length": 156
+    },
+    {
+      "body_length": 900,
+      "padding": 8,
+      "padded_body_length": 908
+    }
+  ]
+}

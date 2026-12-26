@@ -1,0 +1,162 @@
+{
+  "binary_sha256": "2544d2c235dabc08fba9819ee60b50bde12449279c8930fbd48cd2e29da5f86d",
+  "method": "Original ARM64 XML builder executed in Unicorn; ostream byte insertion intercepted, request object fields supplied in recovered libc++ layouts",
+  "fixtures": [
+    {
+      "kind": "hello",
+      "version": "2.1.0",
+      "oauth": false,
+      "smartcard": false,
+      "metadata": {
+        "product_name": "Rust PCoIP",
+        "product_version": "0.1.0",
+        "platform": "macOS",
+        "locale": "en_US",
+        "hostname": "mac-test",
+        "serial_number": "test-device",
+        "server_ip": "192.0.2.1",
+        "server_hostname": "broker.example"
+      },
+      "xml": "<hello>\r\n<client-info>\r\n<product-name>Rust PCoIP</product-name>\r\n<product-version>0.1.0</product-version>\r\n<platform>macOS</platform>\r\n<locale>en_US</locale>\r\n<hostname>mac-test</hostname>\r\n<serial-number>test-device</serial-number>\r\n<device-name>mac-test</device-name>\r\n<pcoip-unique-id>test-device</pcoip-unique-id>\r\n</client-info>\r\n<caps>\r\n<cap>CAP_DISCLAIMER_AUTHENTICATION</cap>\r\n<cap>CAP_NO_AUTHENTICATION</cap>\r\n<cap>CAP_DIALOG_AUTHENTICATION</cap>\r\n<cap>CAP_ALTERNATE_PROVISIONING</cap>\r\n<cap>CAP_GATEWAY_PROVISIONING</cap>\r\n</caps>\r\n<server-address>\r\n<ip-address>192.0.2.1</ip-address>\r\n<hostname>broker.example</hostname>\r\n</server-address>\r\n</hello>\r\n"
+    },
+    {
+      "kind": "hello",
+      "version": "2.1.0",
+      "oauth": true,
+      "smartcard": false,
+      "metadata": {
+        "product_name": "Rust PCoIP",
+        "product_version": "0.1.0",
+        "platform": "macOS",
+        "locale": "en_US",
+        "hostname": "mac-test",
+        "serial_number": "test-device",
+        "server_ip": "192.0.2.1",
+        "server_hostname": "broker.example"
+      },
+      "xml": "<hello>\r\n<client-info>\r\n<product-name>Rust PCoIP</product-name>\r\n<product-version>0.1.0</product-version>\r\n<platform>macOS</platform>\r\n<locale>en_US</locale>\r\n<hostname>mac-test</hostname>\r\n<serial-number>test-device</serial-number>\r\n<device-name>mac-test</device-name>\r\n<pcoip-unique-id>test-device</pcoip-unique-id>\r\n</client-info>\r\n<caps>\r\n<cap>CAP_OAUTH_PKCE_AUTHENTICATION</cap>\r\n<cap>CAP_DISCLAIMER_AUTHENTICATION</cap>\r\n<cap>CAP_NO_AUTHENTICATION</cap>\r\n<cap>CAP_DIALOG_AUTHENTICATION</cap>\r\n<cap>CAP_ALTERNATE_PROVISIONING</cap>\r\n<cap>CAP_GATEWAY_PROVISIONING</cap>\r\n</caps>\r\n<server-address>\r\n<ip-address>192.0.2.1</ip-address>\r\n<hostname>broker.example</hostname>\r\n</server-address>\r\n</hello>\r\n"
+    },
+    {
+      "kind": "hello",
+      "version": "2.1.0",
+      "oauth": false,
+      "smartcard": true,
+      "metadata": {
+        "product_name": "Rust PCoIP",
+        "product_version": "0.1.0",
+        "platform": "macOS",
+        "locale": "en_US",
+        "hostname": "mac-test",
+        "serial_number": "test-device",
+        "server_ip": "192.0.2.1",
+        "server_hostname": "broker.example"
+      },
+      "xml": "<hello>\r\n<client-info>\r\n<product-name>Rust PCoIP</product-name>\r\n<product-version>0.1.0</product-version>\r\n<platform>macOS</platform>\r\n<locale>en_US</locale>\r\n<hostname>mac-test</hostname>\r\n<serial-number>test-device</serial-number>\r\n<device-name>mac-test</device-name>\r\n<pcoip-unique-id>test-device</pcoip-unique-id>\r\n</client-info>\r\n<caps>\r\n<cap>CAP_SMART_CARD</cap>\r\n<cap>CAP_DISCLAIMER_AUTHENTICATION</cap>\r\n<cap>CAP_NO_AUTHENTICATION</cap>\r\n<cap>CAP_DIALOG_AUTHENTICATION</cap>\r\n<cap>CAP_ALTERNATE_PROVISIONING</cap>\r\n<cap>CAP_GATEWAY_PROVISIONING</cap>\r\n</caps>\r\n<server-address>\r\n<ip-address>192.0.2.1</ip-address>\r\n<hostname>broker.example</hostname>\r\n</server-address>\r\n</hello>\r\n"
+    },
+    {
+      "kind": "hello",
+      "version": "2.1.0",
+      "oauth": true,
+      "smartcard": true,
+      "metadata": {
+        "product_name": "Rust PCoIP",
+        "product_version": "0.1.0",
+        "platform": "macOS",
+        "locale": "en_US",
+        "hostname": "mac-test",
+        "serial_number": "test-device",
+        "server_ip": "192.0.2.1",
+        "server_hostname": "broker.example"
+      },
+      "xml": "<hello>\r\n<client-info>\r\n<product-name>Rust PCoIP</product-name>\r\n<product-version>0.1.0</product-version>\r\n<platform>macOS</platform>\r\n<locale>en_US</locale>\r\n<hostname>mac-test</hostname>\r\n<serial-number>test-device</serial-number>\r\n<device-name>mac-test</device-name>\r\n<pcoip-unique-id>test-device</pcoip-unique-id>\r\n</client-info>\r\n<caps>\r\n<cap>CAP_OAUTH_PKCE_AUTHENTICATION</cap>\r\n<cap>CAP_SMART_CARD</cap>\r\n<cap>CAP_DISCLAIMER_AUTHENTICATION</cap>\r\n<cap>CAP_NO_AUTHENTICATION</cap>\r\n<cap>CAP_DIALOG_AUTHENTICATION</cap>\r\n<cap>CAP_ALTERNATE_PROVISIONING</cap>\r\n<cap>CAP_GATEWAY_PROVISIONING</cap>\r\n</caps>\r\n<server-address>\r\n<ip-address>192.0.2.1</ip-address>\r\n<hostname>broker.example</hostname>\r\n</server-address>\r\n</hello>\r\n"
+    },
+    {
+      "kind": "hello",
+      "version": "2.2.0",
+      "oauth": false,
+      "smartcard": false,
+      "metadata": {
+        "product_name": "Rust PCoIP",
+        "product_version": "0.1.0",
+        "platform": "macOS",
+        "locale": "en_US",
+        "hostname": "mac-test",
+        "serial_number": "test-device",
+        "server_ip": "192.0.2.1",
+        "server_hostname": "broker.example"
+      },
+      "xml": "<hello>\r\n<client-info>\r\n<product-name>Rust PCoIP</product-name>\r\n<product-version>0.1.0</product-version>\r\n<platform>macOS</platform>\r\n<locale>en_US</locale>\r\n<hostname>mac-test</hostname>\r\n<serial-number>test-device</serial-number>\r\n<device-name>mac-test</device-name>\r\n<pcoip-unique-id>test-device</pcoip-unique-id>\r\n</client-info>\r\n<caps>\r\n<cap>CAP_DISCLAIMER_AUTHENTICATION</cap>\r\n<cap>CAP_NO_AUTHENTICATION</cap>\r\n<cap>CAP_DIALOG_AUTHENTICATION</cap>\r\n<cap>CAP_ALTERNATE_PROVISIONING</cap>\r\n<cap>CAP_GATEWAY_PROVISIONING</cap>\r\n</caps>\r\n<server-address>\r\n<ip-address>192.0.2.1</ip-address>\r\n<hostname>broker.example</hostname>\r\n</server-address>\r\n</hello>\r\n"
+    },
+    {
+      "kind": "hello",
+      "version": "2.2.0",
+      "oauth": true,
+      "smartcard": false,
+      "metadata": {
+        "product_name": "Rust PCoIP",
+        "product_version": "0.1.0",
+        "platform": "macOS",
+        "locale": "en_US",
+        "hostname": "mac-test",
+        "serial_number": "test-device",
+        "server_ip": "192.0.2.1",
+        "server_hostname": "broker.example"
+      },
+      "xml": "<hello>\r\n<client-info>\r\n<product-name>Rust PCoIP</product-name>\r\n<product-version>0.1.0</product-version>\r\n<platform>macOS</platform>\r\n<locale>en_US</locale>\r\n<hostname>mac-test</hostname>\r\n<serial-number>test-device</serial-number>\r\n<device-name>mac-test</device-name>\r\n<pcoip-unique-id>test-device</pcoip-unique-id>\r\n</client-info>\r\n<caps>\r\n<cap>CAP_OAUTH_PKCE_AUTHENTICATION</cap>\r\n<cap>CAP_OIDC_ID_AUTHENTICATION</cap>\r\n<cap>CAP_DISCLAIMER_AUTHENTICATION</cap>\r\n<cap>CAP_NO_AUTHENTICATION</cap>\r\n<cap>CAP_DIALOG_AUTHENTICATION</cap>\r\n<cap>CAP_ALTERNATE_PROVISIONING</cap>\r\n<cap>CAP_GATEWAY_PROVISIONING</cap>\r\n</caps>\r\n<server-address>\r\n<ip-address>192.0.2.1</ip-address>\r\n<hostname>broker.example</hostname>\r\n</server-address>\r\n</hello>\r\n"
+    },
+    {
+      "kind": "hello",
+      "version": "2.2.0",
+      "oauth": false,
+      "smartcard": true,
+      "metadata": {
+        "product_name": "Rust PCoIP",
+        "product_version": "0.1.0",
+        "platform": "macOS",
+        "locale": "en_US",
+        "hostname": "mac-test",
+        "serial_number": "test-device",
+        "server_ip": "192.0.2.1",
+        "server_hostname": "broker.example"
+      },
+      "xml": "<hello>\r\n<client-info>\r\n<product-name>Rust PCoIP</product-name>\r\n<product-version>0.1.0</product-version>\r\n<platform>macOS</platform>\r\n<locale>en_US</locale>\r\n<hostname>mac-test</hostname>\r\n<serial-number>test-device</serial-number>\r\n<device-name>mac-test</device-name>\r\n<pcoip-unique-id>test-device</pcoip-unique-id>\r\n</client-info>\r\n<caps>\r\n<cap>CAP_SMART_CARD</cap>\r\n<cap>CAP_DISCLAIMER_AUTHENTICATION</cap>\r\n<cap>CAP_NO_AUTHENTICATION</cap>\r\n<cap>CAP_DIALOG_AUTHENTICATION</cap>\r\n<cap>CAP_ALTERNATE_PROVISIONING</cap>\r\n<cap>CAP_GATEWAY_PROVISIONING</cap>\r\n</caps>\r\n<server-address>\r\n<ip-address>192.0.2.1</ip-address>\r\n<hostname>broker.example</hostname>\r\n</server-address>\r\n</hello>\r\n"
+    },
+    {
+      "kind": "hello",
+      "version": "2.2.0",
+      "oauth": true,
+      "smartcard": true,
+      "metadata": {
+        "product_name": "Rust PCoIP",
+        "product_version": "0.1.0",
+        "platform": "macOS",
+        "locale": "en_US",
+        "hostname": "mac-test",
+        "serial_number": "test-device",
+        "server_ip": "192.0.2.1",
+        "server_hostname": "broker.example"
+      },
+      "xml": "<hello>\r\n<client-info>\r\n<product-name>Rust PCoIP</product-name>\r\n<product-version>0.1.0</product-version>\r\n<platform>macOS</platform>\r\n<locale>en_US</locale>\r\n<hostname>mac-test</hostname>\r\n<serial-number>test-device</serial-number>\r\n<device-name>mac-test</device-name>\r\n<pcoip-unique-id>test-device</pcoip-unique-id>\r\n</client-info>\r\n<caps>\r\n<cap>CAP_OAUTH_PKCE_AUTHENTICATION</cap>\r\n<cap>CAP_OIDC_ID_AUTHENTICATION</cap>\r\n<cap>CAP_SMART_CARD</cap>\r\n<cap>CAP_DISCLAIMER_AUTHENTICATION</cap>\r\n<cap>CAP_NO_AUTHENTICATION</cap>\r\n<cap>CAP_DIALOG_AUTHENTICATION</cap>\r\n<cap>CAP_ALTERNATE_PROVISIONING</cap>\r\n<cap>CAP_GATEWAY_PROVISIONING</cap>\r\n</caps>\r\n<server-address>\r\n<ip-address>192.0.2.1</ip-address>\r\n<hostname>broker.example</hostname>\r\n</server-address>\r\n</hello>\r\n"
+    },
+    {
+      "kind": "resources",
+      "xml": "<get-resource-list>\r\n<protocols>\r\n<protocol>PCOIP</protocol>\r\n</protocols>\r\n<resource-types>\r\n<resource-type>DESKTOP</resource-type>\r\n</resource-types>\r\n</get-resource-list>\r\n"
+    },
+    {
+      "kind": "allocate",
+      "resource_id": "",
+      "timezone": "",
+      "client_ip": "192.0.2.2",
+      "mac_address": "00:11:22:33:44:55",
+      "xml": "<allocate-resource>\r\n<protocol>PCOIP</protocol>\r\n<client-info>\r\n<ip-address>192.0.2.2</ip-address>\r\n<mac-address>00:11:22:33:44:55</mac-address>\r\n</client-info>\r\n</allocate-resource>\r\n"
+    },
+    {
+      "kind": "allocate",
+      "resource_id": "desktop-1",
+      "timezone": "UTC",
+      "client_ip": "192.0.2.2",
+      "mac_address": "00:11:22:33:44:55",
+      "xml": "<allocate-resource>\r\n<resource-id>desktop-1</resource-id>\r\n<protocol>PCOIP</protocol>\r\n<client-info>\r\n<time-zone-windows>UTC</time-zone-windows>\r\n<ip-address>192.0.2.2</ip-address>\r\n<mac-address>00:11:22:33:44:55</mac-address>\r\n</client-info>\r\n</allocate-resource>\r\n"
+    }
+  ]
+}

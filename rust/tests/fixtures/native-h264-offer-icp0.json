@@ -1,0 +1,6 @@
+{
+ "source": "Official 26.05.4 client, frozen core PID 67029: ready PRI context video codec slot 0 (h264) capability string, read by work/local-macos/h264-offer/inspect-h264-offer.py",
+ "length": 347,
+ "ends_nul": true,
+ "utf8": "{\n\t\"BitDepth\" : \n\t[\n\t\t\"8BPP\"\n\t],\n\t\"ColorSpace\" : \n\t[\n\t\t\"BT709\"\n\t],\n\t\"Scale\" : \n\t[\n\t\t\"Full\",\n\t\t\"Limited\"\n\t],\n\t\"Software\" : \n\t{\n\t\t\"BitDepth\" : \n\t\t[\n\t\t\t\"8BPP\"\n\t\t],\n\t\t\"ColorSpace\" : \n\t\t[\n\t\t\t\"BT709\"\n\t\t],\n\t\t\"Scale\" : \n\t\t[\n\t\t\t\"Full\",\n\t\t\t\"Limited\"\n\t\t],\n\t\t\"Subsampling\" : \n\t\t[\n\t\t\t\"4:4:4\",\n\t\t\t\"4:2:0\"\n\t\t]\n\t},\n\t\"Subsampling\" : \n\t[\n\t\t\"4:4:4\",\n\t\t\"4:2:0\"\n\t]\n}\n"
+}

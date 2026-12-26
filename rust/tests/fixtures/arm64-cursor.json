@@ -1,0 +1,75 @@
+{
+  "binary_sha256": "ddde0bd9fd2263bc6640deb73d6d7d98dc3dec34eeaae75fa8b2b7ee15353435",
+  "scope": "Original ARM64 cursor handlers executed with logging/memory-copy and callback delivery stubbed. Not a desktop session.",
+  "fixtures": [
+    {
+      "handler": "0x115860",
+      "apdu_hex": "000a0003000000650082000002010000112233ff99887780",
+      "native_callback": [
+        {
+          "event": 3,
+          "format": 0,
+          "hotspot": [
+            0,
+            0
+          ],
+          "dimensions": [
+            2,
+            1
+          ],
+          "depths": [
+            0,
+            0
+          ],
+          "bitmap_hex": "112233ff99887780"
+        }
+      ]
+    },
+    {
+      "handler": "0x115a64",
+      "apdu_hex": "000a00040000006602000000",
+      "native_callback": [
+        {
+          "event": 3,
+          "format": 0,
+          "hotspot": [
+            0,
+            0
+          ],
+          "dimensions": [
+            2,
+            1
+          ],
+          "depths": [
+            0,
+            0
+          ],
+          "bitmap_hex": "112233ff99887780"
+        }
+      ]
+    },
+    {
+      "handler": "0x11638c",
+      "apdu_hex": "000a00080000006700000000",
+      "native_callback": [
+        {
+          "event": 9,
+          "visible": 0
+        }
+      ]
+    },
+    {
+      "handler": "0x11658c",
+      "apdu_hex": "000a0005000000681234abcd",
+      "native_callback": [
+        {
+          "event": 10,
+          "position": [
+            4660,
+            43981
+          ]
+        }
+      ]
+    }
+  ]
+}
